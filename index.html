@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Younes Nioua — Cybersecurity & AI Developer</title>
-<meta name="description" content="Cybersecurity & Counter-Terrorism student and freelance IT/AI developer. Projects in security, networking, automation and AI.">
+<title>Younes Nioua — Python &amp; C# Developer | Remote (Belgium / EU)</title>
+<meta name="description" content="Software developer — Python, C#, FastAPI, React. I ship complete applications with auth, tests and a deploy path. Open to remote development work in Belgium and across the EU.">
+<meta name="keywords" content="Python developer, C# developer, FastAPI, backend developer, remote developer Belgium, freelance developer, application security">
+<meta property="og:title" content="Younes Nioua — Python &amp; C# Developer">
+<meta property="og:description" content="I ship complete applications: auth, tests, error handling, deploy path. Open to remote work (Belgium / EU).">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
 <style>
   :root{
     --bg:#0e1a2b; --surface:#152840; --surface2:#1b3251;
-    --accent:#5ea0e0; --accent-soft:#2f5c8a;
+    --accent:#5ea0e0; --accent-soft:#2f5c8a; --ok:#4ec9a0;
     --text:#e9f0f8; --muted:#9db3cc; --line:#284363;
     --radius:14px; --max:960px;
   }
@@ -28,13 +33,28 @@
 
   /* Hero */
   header.hero{
-    padding:96px 0 72px;
+    padding:88px 0 64px;
     background:radial-gradient(1200px 500px at 50% -10%, #1c3a5e 0%, var(--bg) 60%);
     text-align:center;
   }
   .hero h1{font-size:2.7rem; margin:0 0 10px; letter-spacing:1px}
   .hero .role{color:var(--accent); font-weight:600; font-size:1.15rem}
-  .hero .sub{color:var(--muted); max-width:620px; margin:16px auto 28px}
+  .hero .sub{color:var(--muted); max-width:640px; margin:16px auto 24px}
+  .avail{
+    display:inline-flex; align-items:center; gap:9px; margin-bottom:26px;
+    background:rgba(78,201,160,.10); border:1px solid rgba(78,201,160,.35);
+    color:var(--ok); padding:7px 15px; border-radius:20px;
+    font-size:.88rem; font-weight:600;
+  }
+  .avail::before{
+    content:""; width:8px; height:8px; border-radius:50%;
+    background:var(--ok); box-shadow:0 0 0 0 rgba(78,201,160,.6);
+    animation:pulse 2.2s infinite;
+  }
+  @keyframes pulse{
+    70%{box-shadow:0 0 0 9px rgba(78,201,160,0)}
+    100%{box-shadow:0 0 0 0 rgba(78,201,160,0)}
+  }
   .btns{display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
   .btn{
     display:inline-block; padding:11px 20px; border-radius:10px;
@@ -44,6 +64,20 @@
   .btn:hover{background:var(--surface2); text-decoration:none; transform:translateY(-1px)}
   .btn.primary{background:var(--accent); color:#08131f; border-color:var(--accent)}
   .btn.primary:hover{background:#79b2e8}
+
+  /* Flagship */
+  .flagship{
+    background:var(--surface); border:1px solid var(--accent-soft);
+    border-radius:var(--radius); padding:26px 26px 22px;
+  }
+  .flagship .tag{font-size:.72rem; text-transform:uppercase; letter-spacing:1.4px; color:var(--accent); font-weight:700}
+  .flagship h3{margin:8px 0 6px; font-size:1.35rem}
+  .flagship .lede{color:var(--muted); margin:0 0 18px}
+  .flagship ul{margin:0 0 18px; padding-left:20px; color:var(--muted)}
+  .flagship li{margin-bottom:7px}
+  .flagship b{color:var(--text)}
+  .stack{display:flex; flex-wrap:wrap; gap:7px; margin-bottom:18px}
+  .stack span{background:var(--bg); border:1px solid var(--line); padding:4px 11px; border-radius:14px; font-size:.8rem; color:var(--muted)}
 
   /* Skills */
   .skillgroup{margin-bottom:16px}
@@ -62,7 +96,11 @@
   .card h3{margin:6px 0 8px; font-size:1.1rem}
   .card p{margin:0 0 14px; color:var(--muted); font-size:.9rem; flex:1}
   .card .link{font-size:.88rem; font-weight:600}
+
   .about p{color:var(--muted); max-width:720px}
+  .about b{color:var(--text)}
+  .work p{color:var(--muted); max-width:720px}
+  .work b{color:var(--text)}
   footer{padding:40px 0 56px; text-align:center; color:var(--muted); border-top:1px solid var(--line)}
   footer a{margin:0 8px}
   @media(max-width:600px){ .hero h1{font-size:2.1rem} }
@@ -73,71 +111,119 @@
 <header class="hero">
   <div class="wrap">
     <h1>Younes Nioua</h1>
-    <div class="role">Cybersecurity &amp; AI Developer</div>
-    <p class="sub">Cybersecurity &amp; Counter-Terrorism student and freelance developer.
-    I build security tooling, network utilities and AI-automation — turning manual
-    problems into small, reliable programs.</p>
+    <div class="role">Software Developer — Python &amp; C#</div>
+    <p class="sub">I build complete, working software: not demos, but applications with
+    authentication, tests, error handling and a deploy path. Backend, automation, and
+    the places where code meets security.</p>
+    <div class="avail">Open to remote development work — Belgium / EU</div>
     <div class="btns">
       <a class="btn primary" href="https://github.com/JonasN145" target="_blank" rel="noopener">GitHub</a>
       <a class="btn" href="Younes-Nioua-CV.pdf" target="_blank">Download CV (PDF)</a>
-      <a class="btn" href="mailto:younesnva@gmail.com">Email</a>
+      <a class="btn" href="mailto:nioua.consulting@gmail.com">Email me</a>
     </div>
   </div>
 </header>
 
-<section class="about wrap" id="about">
-  <h2>About<span>.</span></h2>
-  <p>I'm an IT Technician graduate now studying Cybersecurity &amp; Counter-Terrorism at
-  HENALLUX, and working freelance on AI-automation, web and security tools. I did a
-  cybersecurity engineering internship at Alstom, and I'm most interested in where
-  <b style="color:var(--text)">security meets automation</b> — SOC/home labs, network
-  defense, NIS2, and LLM-driven workflows.</p>
-</section>
-
-<section class="wrap" id="skills">
-  <h2>Skills<span>.</span></h2>
-  <div class="skillgroup"><b>AI &amp; Automation</b><div class="chips">
-    <span class="chip">LLM orchestration</span><span class="chip">Multi-agent systems</span>
-    <span class="chip">Prompt engineering</span><span class="chip">n8n</span>
-    <span class="chip">Web scraping</span><span class="chip">Data automation</span></div></div>
-  <div class="skillgroup"><b>Cybersecurity</b><div class="chips">
-    <span class="chip">Network security</span><span class="chip">Firewall / VPN</span>
-    <span class="chip">Vulnerability scanning</span><span class="chip">Log / SIEM analysis</span>
-    <span class="chip">NIS2 fundamentals</span></div></div>
-  <div class="skillgroup"><b>Programming &amp; Tools</b><div class="chips">
-    <span class="chip">Python</span><span class="chip">Java</span><span class="chip">HTML/CSS/JS</span>
-    <span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">Git</span>
-    <span class="chip">SQL</span></div></div>
+<section class="wrap" id="flagship">
+  <h2>The project I'd want to be judged on<span>.</span></h2>
+  <div class="flagship">
+    <span class="tag">Full-stack · Production</span>
+    <h3>shopify-sync — supplier feed → inventory &amp; price sync</h3>
+    <p class="lede">A Shopify application that keeps a store's stock and pricing in sync
+    with supplier feeds, built and tested end to end against a real store.</p>
+    <ul>
+      <li><b>~110 automated tests</b>, backend and frontend, running in CI.</li>
+      <li><b>A rules engine</b> — margins, MAP floors, price-swing guards, stock buffers —
+          producing a full <b>exception report</b> instead of failing silently.</li>
+      <li><b>OAuth 2.0</b>, HMAC-verified webhooks, GDPR endpoints, Shopify Billing,
+          Fernet-encrypted tokens at rest.</li>
+      <li><b>Feed ingestion</b> over HTTP, Google Sheets, FTP/FTPS and SFTP — with SSRF
+          protection validating <b>every redirect hop</b> and per-IP rate limiting.</li>
+      <li>I wrote a full <b>security review</b> of my own code and fixed what it found,
+          including a freemium bypass and an SSRF-via-redirect.</li>
+    </ul>
+    <div class="stack">
+      <span>Python</span><span>FastAPI</span><span>SQLAlchemy (async)</span>
+      <span>React</span><span>Vite</span><span>Docker</span><span>pytest</span>
+      <span>GraphQL</span><span>PostgreSQL / SQLite</span>
+    </div>
+    <a class="btn primary" href="https://github.com/JonasN145/shopify-sync" target="_blank" rel="noopener">Read the code →</a>
+  </div>
 </section>
 
 <section class="wrap" id="projects">
-  <h2>Featured projects<span>.</span></h2>
+  <h2>Other projects<span>.</span></h2>
   <div class="grid" id="cards"></div>
-  <p style="margin-top:20px;color:var(--muted)">See all projects on
+  <p style="margin-top:20px;color:var(--muted)">All projects on
     <a href="https://github.com/JonasN145" target="_blank" rel="noopener">github.com/JonasN145</a>.</p>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Tech<span>.</span></h2>
+  <div class="skillgroup"><b>Languages</b><div class="chips">
+    <span class="chip">Python</span><span class="chip">C#</span><span class="chip">C</span>
+    <span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">Bash</span></div></div>
+  <div class="skillgroup"><b>Backend</b><div class="chips">
+    <span class="chip">FastAPI</span><span class="chip">Flask</span>
+    <span class="chip">SQLAlchemy (async)</span><span class="chip">REST APIs</span>
+    <span class="chip">GraphQL clients</span><span class="chip">OAuth 2.0</span>
+    <span class="chip">PostgreSQL</span><span class="chip">SQLite</span></div></div>
+  <div class="skillgroup"><b>Frontend</b><div class="chips">
+    <span class="chip">React</span><span class="chip">Vite</span><span class="chip">HTML/CSS</span></div></div>
+  <div class="skillgroup"><b>Infrastructure &amp; tooling</b><div class="chips">
+    <span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Git</span>
+    <span class="chip">GitHub Actions</span><span class="chip">pytest</span><span class="chip">n8n</span></div></div>
+  <div class="skillgroup"><b>Security</b><div class="chips">
+    <span class="chip">Application security</span><span class="chip">Network hardening</span>
+    <span class="chip">Nmap</span><span class="chip">Log / SIEM analysis</span>
+    <span class="chip">NIS2 &amp; CyberFundamentals</span><span class="chip">TryHackMe / HTB</span></div></div>
+</section>
+
+<section class="about wrap" id="about">
+  <h2>Background<span>.</span></h2>
+  <p>I'm studying for a <b>Bachelor in Cybersecurity &amp; Counter-Terrorism</b> at HENALLUX,
+  after a technical diploma in applied IT. I did a <b>cybersecurity engineering internship
+  at Alstom</b>, running security test sequences on embedded electronic boards for rail
+  systems — which is where I learned what it means for software to be verified rather than
+  merely finished.</p>
+  <p>Since 2023 I've worked freelance on automation, scraping and data tooling. Coming from
+  security shapes how I write code: I think about untrusted input, edge cases and what
+  breaks before I think about the happy path.</p>
+</section>
+
+<section class="work wrap" id="work">
+  <h2>Working with me<span>.</span></h2>
+  <p>I do my best work <b>asynchronously</b> — written specs, clear scope, code you can
+  read and review on your own time. I'm looking for <b>remote development work</b>,
+  contract or employed, and I have a strong preference for teams that assess candidates
+  on <b>what they ship</b> rather than on an interview panel. Give me a take-home problem
+  and I'll send back something that runs.</p>
+  <p style="margin-top:18px">
+    <a class="btn primary" href="mailto:nioua.consulting@gmail.com">nioua.consulting@gmail.com</a>
+  </p>
 </section>
 
 <footer>
   <div class="wrap">
     <a href="https://github.com/JonasN145" target="_blank" rel="noopener">GitHub</a>·
-    <a href="mailto:younesnva@gmail.com">younesnva@gmail.com</a>·
+    <a href="mailto:nioua.consulting@gmail.com">nioua.consulting@gmail.com</a>·
     <a href="Younes-Nioua-CV.pdf" target="_blank">CV</a>
-    <p style="margin-top:14px;font-size:.85rem">© Younes Nioua</p>
+    <p style="margin-top:14px;font-size:.85rem">© Younes Nioua — Charleroi, Belgium</p>
   </div>
 </footer>
 
 <script>
   const U = "https://github.com/JonasN145/";
   const projects = [
-    ["Cybersecurity","Port Scanner","Fast multithreaded TCP port scanner in pure Python.","port-scanner"],
-    ["Cybersecurity","Log Analyzer","Detects SSH brute-force attempts in auth logs (SOC triage).","log-analyzer"],
-    ["Cybersecurity","File Integrity Checker","SHA-256 baseline & verify to detect tampering (FIM).","file-integrity-checker"],
-    ["Networking","Subnet Calculator","IPv4 subnet calculator with VLSM-style splitting.","subnet-calculator"],
-    ["Networking","DNS Lookup","Multi-record DNS client (A, MX, TXT, NS…).","dns-lookup"],
-    ["AI","LLM Chatbot","Terminal chatbot for any OpenAI-compatible API.","llm-chatbot"],
-    ["Automation","Web Scraper","Scrapes catalogues to CSV & JSON (requests + BeautifulSoup).","python-web-scraper"],
-    ["Automation","Sheets Cleaner","Cleans messy CSV/Excel with a change report.","sheets-cleaner"],
-    ["Full-stack","URL Shortener","URL shortener web app — Flask + SQLite.","url-shortener"],
+    ["Automation","Web Scraper","Pagination, polite rate limiting, CSV &amp; JSON export.","python-web-scraper"],
+    ["Automation","Excel / CSV Cleaner","Normalises names, emails and phone numbers; removes duplicates; reports every change.","Python-Excel-cleaner"],
+    ["Full-stack","URL Shortener","Flask + SQLite web app with redirect handling.","url-shortener"],
+    ["Security","Port Scanner","Multithreaded TCP port scanner — standard library only.","port-scanner"],
+    ["Security","Log Analyzer","Detects SSH brute-force patterns in auth logs.","log-analyzer"],
+    ["Security","Directory Brute-forcer","Threaded discovery of hidden web paths.","dir-bruteforcer"],
+    ["Security","File Integrity Checker","SHA-256 baseline and verification to detect tampering.","file-integrity-checker"],
+    ["Networking","Subnet Calculator","IPv4 subnetting with VLSM-style splitting.","subnet-calculator"],
+    ["AI","LLM Chatbot","Terminal client for any OpenAI-compatible API.","llm-chatbot"],
   ];
   document.getElementById("cards").innerHTML = projects.map(p => `
     <div class="card">
